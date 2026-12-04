@@ -832,6 +832,35 @@ images:[
 tools:[]
 },
 
+{id:16,
+title:"Reel immobilier — Pozzo",
+category:"Vidéo",
+
+shortDescription:
+"Visite vidéo d'une maison avec spa à Guilberville, format réseaux sociaux",
+
+description:
+"Vidéo test réalisée pour ma candidature chez Pozzo Immobilier 🏡 : un reel vertical d'1 min 13 pour présenter une maison avec spa à Guilberville, au format Instagram, TikTok et Facebook. J'ai tout pris en charge, du tournage au montage : présentation face caméra, visite pièce par pièce, voix off, sous-titres dynamiques, carte de localisation animée, encart « BONUS » pour le spa et fin animée avec le prix et le contact de l'agence, le tout aux couleurs de Pozzo. Objectif : donner envie de visiter en moins d'une minute et demie, et montrer comment une agence peut faire vivre ses annonces sur les réseaux sociaux 📲",
+
+image:"/projects/video/pozzo-guilberville.jpg",
+
+images:[],
+
+localVideos:[
+{
+title:"Maison avec spa — Guilberville (50160) · 290 000 €",
+src:"/videos/video/pozzo-guilberville.mp4",
+poster:"/projects/video/pozzo-guilberville.jpg",
+format:"vertical"
+}
+],
+
+tools:[
+"Premiere Pro",
+"Photoshop"
+]
+},
+
 ];
 
 

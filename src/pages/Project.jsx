@@ -92,7 +92,13 @@ project.localVideos.map(video=>(
 
 <figure
 key={video.src}
-className={video.format === "horizontal" ? "md:col-span-2" : ""}
+className={
+video.format === "horizontal"
+? "md:col-span-2"
+: video.format === "vertical"
+? "md:col-span-2 w-full max-w-sm mx-auto"
+: ""
+}
 >
 
 <video
@@ -102,7 +108,7 @@ w-full
 rounded-2xl
 bg-black
 object-cover
-${video.format === "square" ? "aspect-square" : "aspect-video"}
+${video.format === "square" ? "aspect-square" : video.format === "vertical" ? "aspect-[9/16]" : "aspect-video"}
 `}
 
 src={video.src}

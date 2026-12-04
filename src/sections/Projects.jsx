@@ -20,7 +20,7 @@ const [selectedImage, setSelectedImage] = useState(null);
 
 
 // Ordre d'affichage des catégories (et des boutons de filtre)
-const CATEGORY_ORDER = ["Stages", "I.A", "MotionDesign", "Infographies", "3D"];
+const CATEGORY_ORDER = ["Stages", "Vidéo", "I.A", "MotionDesign", "Infographies", "3D"];
 
 const CATEGORY_LABELS = {
 "MotionDesign":"Motion design",
@@ -30,7 +30,7 @@ const label = (cat)=> CATEGORY_LABELS[cat] || cat;
 
 // Ordre des projets à l'intérieur de chaque catégorie (par id).
 // Pour changer l'ordre, il suffit de déplacer les numéros ici.
-const PROJECT_ORDER = [15, 14, 8, 9, 12, 11, 10, 13, 2, 6, 7, 5, 4, 3, 1];
+const PROJECT_ORDER = [15, 14, 8, 9, 12, 11, 10, 16, 13, 2, 6, 7, 5, 4, 3, 1];
 
 const rank = (p)=>{
 const i = PROJECT_ORDER.indexOf(p.id);
